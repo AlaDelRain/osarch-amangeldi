@@ -1,0 +1,126 @@
+6)
+
+C:\dojo>dir /b C:\Windows\System32\net*.exe
+net.exe
+net1.exe
+netbtugc.exe
+netcfg.exe
+NetCfgNotifyObjectHost.exe
+NetEvtFwdr.exe
+NetHost.exe
+netiougc.exe
+Netplwiz.exe
+netsh.exe
+NETSTAT.EXE
+
+7)
+C:\dojo>dir /b C:\Windows\System32\*.dll | find /c /v ""
+3768
+
+8)
+
+C:\dojo>tasklist /svc | findstr /i "svchost.exe"
+svchost.exe                   1824 BrokerInfrastructure, DcomLaunch, PlugPlay,
+svchost.exe                   1972 RpcEptMapper, RpcSs
+svchost.exe                   2016 LSM
+svchost.exe                   1712 HvHost
+svchost.exe                   1620 BDESVC
+svchost.exe                   2116 nsi
+svchost.exe                   2124 BTAGService
+svchost.exe                   2132 lmhosts
+svchost.exe                   2140 bthserv
+svchost.exe                   2148 BthAvctpSvc
+svchost.exe                   2360 NcbService
+svchost.exe                   2368 TimeBrokerSvc
+svchost.exe                   2388 CoreMessagingRegistrar
+svchost.exe                   2396 Dnscache
+svchost.exe                   2548 Dhcp
+svchost.exe                   2580 DisplayEnhancementService
+svchost.exe                   2612 hidserv
+svchost.exe                   2688 netprofm
+svchost.exe                   2732 ProfSvc
+svchost.exe                   2864 WinHttpAutoProxySvc
+svchost.exe                   2976 UserManager
+svchost.exe                   3012 DeviceAssociationService
+svchost.exe                   2452 Wcmsvc
+svchost.exe                   3416 hns
+svchost.exe                   3488 Winmgmt
+svchost.exe                   3544 Schedule
+svchost.exe                   3588 nvagent
+svchost.exe                   3732 BFE, mpssvc
+svchost.exe                   3860 EventSystem
+svchost.exe                   3888 EventLog
+svchost.exe                   3944 fdPHost
+svchost.exe                   3484 SysMain
+svchost.exe                   3712 Themes
+svchost.exe                   3652 SENS
+svchost.exe                   3824 FDResPub
+svchost.exe                   4128 AudioEndpointBuilder
+svchost.exe                   4136 FontCache
+svchost.exe                   4280 CryptSvc
+svchost.exe                   4328 Audiosrv
+svchost.exe                   4404 SharedAccess
+svchost.exe                   4412 TextInputManagementService
+svchost.exe                   4516 StateRepository
+svchost.exe                   4536 DusmSvc
+svchost.exe                   4724 WlanSvc
+svchost.exe                   4792 ShellHWDetection
+svchost.exe                   4888 SSDPSRV
+svchost.exe                   5052 LanmanWorkstation
+svchost.exe                   5204 DispBrokerDesktopSvc
+svchost.exe                   5212 DPS
+svchost.exe                   5296 DiagTrack
+svchost.exe                   5348 iphlpsvc
+svchost.exe                   5356 IKEEXT
+svchost.exe                   5848 TrkWks
+svchost.exe                   5924 WpnService
+svchost.exe                   6428 LanmanServer
+svchost.exe                   8476 RmSvc
+svchost.exe                   8488 Netman
+svchost.exe                   9184 Appinfo
+svchost.exe                   8172 camsvc
+svchost.exe                   9112 AppXSvc
+svchost.exe                  10448 WSAIFabricSvc
+svchost.exe                  10692 CDPUserSvc_af952
+svchost.exe                  10736 BluetoothUserService_af952
+svchost.exe                  10908 webthreatdefusersvc_af952
+svchost.exe                  11240 WpnUserService_af952
+svchost.exe                  11260 TokenBroker
+svchost.exe                  11968 PolicyAgent
+svchost.exe                  12096 lfsvc
+svchost.exe                  12116 CDPSvc
+svchost.exe                  13096 DeviceInstall
+svchost.exe                  13260 cbdhsvc_af952
+svchost.exe                  14232 InstallService
+svchost.exe                  14328 StorSvc
+svchost.exe                   9920 UdkUserSvc_af952
+svchost.exe                  15116 PcaSvc
+svchost.exe                  17276 InventorySvc
+svchost.exe                  19212 UsoSvc
+svchost.exe                  11696 whesvc
+svchost.exe                  11756 wscsvc
+svchost.exe                   5608 NcdAutoSetup
+svchost.exe                  20308 wuqisvc
+svchost.exe                  22044 SstpSvc
+svchost.exe                  16140 DevicesFlowUserSvc_af952
+svchost.exe                  11820 TapiSrv
+svchost.exe                  19944 RasMan
+svchost.exe                   3108 SensorService
+svchost.exe                   4048 XblAuthManager
+svchost.exe                   3180 LicenseManager
+svchost.exe                   4164 DsSvc
+svchost.exe                  15372 W32Time
+svchost.exe                  16144 gpsvc
+svchost.exe                  18980 wlidsvc
+
+13)
+C:\dojo>netstat -ano | findstr ":135"
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1972
+  TCP    [::]:135               [::]:0                 LISTENING       1972
+14)
+
+C:\dojo>tasklist /fi "PID eq 1972"
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+svchost.exe                   1972 Services                   0     20,128 K
